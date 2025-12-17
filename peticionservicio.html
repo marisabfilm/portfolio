@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Petición de servicios</title>
+</head>
+<body>
+    <header>
+        <h1>Petición de servicios</h1>
+    </header>
+    
+    <body>
+    
+        <h1>Solicitud de servicios de desarrollo web</h1>
+        <p>
+            Rellena el siguiente formulario para solicitar un presupuesto.
+            Cuanta más información nos facilites, mejor podremos adaptarnos a tus necesidades.
+        </p>
+    
+        <form action="#" method="post">
+    
+            <!-- DATOS DE CONTACTO -->
+            <fieldset>
+                <legend>Datos de contacto</legend>
+    
+                <label>Nombre y apellidos *</label><br>
+                <input type="text" name="nombre" required><br><br>
+    
+                <label>Empresa (opcional)</label><br>
+                <input type="text" name="empresa"><br><br>
+    
+                <label>Email *</label><br>
+                <input type="email" name="email" required><br><br>
+    
+                <label>Teléfono</label><br>
+                <input type="tel" name="telefono"><br><br>
+    
+                <label>País / Ciudad</label><br>
+                <input type="text" name="ubicacion"><br>
+            </fieldset>
+    
+            <br>
+    
+            <!-- INFORMACIÓN DEL PROYECTO -->
+            <fieldset>
+                <legend>Información general del proyecto</legend>
+    
+                <label>Nombre del proyecto</label><br>
+                <input type="text" name="nombre_proyecto"><br><br>
+    
+                <label>Tipo de proyecto *</label><br>
+                <select name="tipo_proyecto" required>
+                    <option value="">Selecciona una opción</option>
+                    <option value="web_corporativa">Web corporativa</option>
+                    <option value="tienda_online">Tienda online</option>
+                    <option value="landing_page">Landing page</option>
+                    <option value="blog">Blog</option>
+                    <option value="aplicacion_web">Aplicación web</option>
+                    <option value="rediseño">Rediseño de web existente</option>
+                    <option value="otro">Otro</option>
+                </select><br><br>
+    
+                <label>Descripción del proyecto *</label><br>
+                <textarea name="descripcion" rows="5" cols="40" required></textarea><br><br>
+    
+                <label>Objetivo principal</label><br>
+                <select name="objetivo">
+                    <option value="vender">Vender</option>
+                    <option value="leads">Generar contactos</option>
+                    <option value="informar">Informar</option>
+                    <option value="marca">Marca personal</option>
+                    <option value="otro">Otro</option>
+                </select>
+            </fieldset>
+    
+            <br>
+    
+            <!-- PÚBLICO OBJETIVO -->
+            <fieldset>
+                <legend>Público objetivo</legend>
+    
+                <label>Tipo de público</label><br>
+                <input type="text" name="publico"><br><br>
+    
+                <label>Idioma(s) de la web</label><br>
+                <input type="text" name="idiomas"><br><br>
+    
+                <label>¿Web multidioma?</label><br>
+                <input type="radio" name="multidioma" value="si"> Sí
+                <input type="radio" name="multidioma" value="no"> No
+            </fieldset>
+    
+            <br>
+    
+            <!-- FUNCIONALIDADES -->
+            <fieldset>
+                <legend>Funcionalidades necesarias</legend>
+    
+                <input type="checkbox" name="funcionalidades[]" value="formulario"> Formulario de contacto<br>
+                <input type="checkbox" name="funcionalidades[]" value="login"> Área privada / Login<br>
+                <input type="checkbox" name="funcionalidades[]" value="tienda"> Tienda online<br>
+                <input type="checkbox" name="funcionalidades[]" value="pagos"> Pasarela de pago<br>
+                <input type="checkbox" name="funcionalidades[]" value="blog"> Blog<br>
+                <input type="checkbox" name="funcionalidades[]" value="seo"> SEO básico<br>
+                <input type="checkbox" name="funcionalidades[]" value="analitica"> Analítica web<br><br>
+    
+                <label>Otras funcionalidades</label><br>
+                <textarea name="otras_funcionalidades" rows="3" cols="40"></textarea>
+            </fieldset>
+    
+            <br>
+    
+            <!-- DISEÑO -->
+            <fieldset>
+                <legend>Diseño y referencias</legend>
+    
+                <label>¿Tiene identidad visual?</label><br>
+                <input type="checkbox" name="branding" value="logo"> Logo
+                <input type="checkbox" name="branding" value="colores"> Colores corporativos
+                <input type="checkbox" name="branding" value="tipografia"> Tipografía<br><br>
+    
+                <label>Webs de referencia</label><br>
+                <textarea name="referencias" rows="3" cols="40"></textarea><br><br>
+    
+                <label>Tipo de diseño</label><br>
+                <select name="tipo_diseno">
+                    <option value="plantilla">Plantilla</option>
+                    <option value="personalizado">Diseño personalizado</option>
+                </select>
+            </fieldset>
+    
+            <br>
+    
+            <!-- HOSTING Y DOMINIO -->
+            <fieldset>
+                <legend>Hosting y dominio</legend>
+    
+                <label>¿Dispone de hosting?</label><br>
+                <select name="hosting">
+                    <option value="si">Sí</option>
+                    <option value="no">No</option>
+                    <option value="no_lo_se">No lo sé</option>
+                </select><br><br>
+    
+                <label>Proveedor de hosting (si aplica)</label><br>
+                <input type="text" name="proveedor_hosting"><br><br>
+    
+                <label>¿Dispone de dominio?</label><br>
+                <input type="radio" name="dominio" value="si"> Sí
+                <input type="radio" name="dominio" value="no"> No<br><br>
+    
+                <label>Nombre del dominio</label><br>
+                <input type="text" name="nombre_dominio">
+            </fieldset>
+    
+            <br>
+    
+            <!-- PLAZOS Y PRESUPUESTO -->
+            <fieldset>
+                <legend>Plazos y presupuesto</legend>
+    
+                <label>Fecha deseada de entrega</label><br>
+                <input type="date" name="fecha"><br><br>
+    
+                <label>Presupuesto aproximado</label><br>
+                <select name="presupuesto">
+                    <option value="bajo">Menos de 1.000 €</option>
+                    <option value="medio">Entre 1.000 € y 3.000 €</option>
+                    <option value="alto">Más de 3.000 €</option>
+                    <option value="definir">A definir</option>
+                </select>
+            </fieldset>
+    
+            <br>
+    
+            <!-- INFORMACIÓN ADICIONAL -->
+            <fieldset>
+                <legend>Información adicional</legend>
+    
+                <textarea name="comentarios" rows="5" cols="50"></textarea>
+            </fieldset>
+    
+            <br>
+    
+            <!-- LEGAL -->
+            <input type="checkbox" name="privacidad" required>
+            Acepto la política de privacidad *
+    
+            <br><br>
+    
+            <input type="submit" value="Solicitar presupuesto">
+    
+        </form>
+
+</body>
+</html>
