@@ -1,53 +1,63 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
+    <!-- Ajustes básicos -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Petición de servicios</title>
 </head>
 
 <body>
+
+    <!-- Título principal -->
     <header>
         <h1>Petición de servicios</h1>
     </header>
 
+    <!-- Texto introductorio -->
     <p>
-        ¡Hola! Cuéntame un poco sobre tu proyecto, me encantará conocer tu idea.
-        Así podré preparar una propuesta que se ajuste perfectamente a lo que necesitas.
+        ¡Hola! Cuéntame un poco sobre tu proyecto, me encantaría conocer tu idea.
     </p>
 
+    <!-- Formulario -->
     <form action="#" method="post">
 
-        <!-- DATOS DE CONTACTO -->
+        <!-- Datos de contacto -->
         <fieldset>
             <legend>Tu info de contacto</legend>
 
+            <!-- Nombre -->
             <label for="nombre">¿Cómo te llamas? *</label><br>
             <input type="text" name="nombre" id="nombre" required><br><br>
 
+            <!-- Empresa -->
             <label for="empresa">¿Tienes empresa?</label><br>
             <input type="text" name="empresa" id="empresa"><br><br>
 
+            <!-- Email -->
             <label for="email">Correo electrónico *</label><br>
-            <input type="email" placeholder="hola@dominio.com" name="email" id="email" required><br><br>
+            <input type="email" name="email" id="email" placeholder="hola@dominio.com" required><br><br>
 
+            <!-- Teléfono -->
             <label for="telefono">Teléfono</label><br>
             <input type="tel" name="telefono" id="telefono"><br><br>
 
+            <!-- Ubicación -->
             <label for="ubicacion">País / Ciudad</label><br>
             <input type="text" name="ubicacion" id="ubicacion">
         </fieldset>
 
         <br>
 
-        <!-- INFORMACIÓN DEL PROYECTO -->
+        <!-- Información del proyecto -->
         <fieldset>
             <legend>Sobre tu proyecto</legend>
 
+            <!-- Nombre del proyecto -->
             <label for="nombre_proyecto">Nombre del proyecto</label><br>
             <input type="text" name="nombre_proyecto" id="nombre_proyecto"><br><br>
 
+            <!-- Tipo de proyecto -->
             <label for="tipo_proyecto">Tipo de proyecto *</label><br>
             <select name="tipo_proyecto" id="tipo_proyecto" required>
                 <option value="">Elige una opción</option>
@@ -56,201 +66,157 @@
                 <option value="landing_page">Landing page</option>
                 <option value="blog">Blog</option>
                 <option value="aplicacion_web">Aplicación web</option>
-                <option value="rediseño">Rediseño de web existente</option>
+                <option value="rediseño">Rediseño</option>
                 <option value="otro">Otro</option>
             </select><br><br>
 
-            <label for="descripcion">Cuéntame un poco más *</label><br>
-            <textarea name="descripcion" id="descripcion" rows="5" cols="40" required></textarea><br><br>
+            <!-- Descripción -->
+            <label for="descripcion">Descripción *</label><br>
+            <textarea name="descripcion" id="descripcion" rows="5" required></textarea><br><br>
 
-            <label for="objetivo">¿Cuál es el objetivo principal?</label><br>
+            <!-- Objetivo -->
+            <label for="objetivo">Objetivo principal</label><br>
             <select name="objetivo" id="objetivo">
-                <option value="vender">Vender productos/servicios</option>
-                <option value="leads">Conseguir clientes potenciales</option>
-                <option value="informar">Informar sobre mi negocio</option>
-                <option value="marca">Potenciar mi marca</option>
+                <option value="vender">Vender</option>
+                <option value="leads">Conseguir clientes</option>
+                <option value="informar">Informar</option>
+                <option value="marca">Marca</option>
                 <option value="otro">Otro</option>
             </select>
         </fieldset>
 
         <br>
 
-        <!-- PÚBLICO OBJETIVO -->
+        <!-- Público objetivo -->
         <fieldset>
             <legend>Público objetivo</legend>
 
-            <label for="rango_edad">Rango de edad</label><br>
+            <!-- Edad -->
+            <label for="rango_edad">Edad</label><br>
             <select name="rango_edad" id="rango_edad">
-                <option value="">Selecciona una opción</option>
-                <option value="18-25">18-25 años</option>
-                <option value="26-35">26-35 años</option>
-                <option value="36-45">36-45 años</option>
-                <option value="46-60">46-60 años</option>
-                <option value="60+">Más de 60 años</option>
+                <option value="">Selecciona</option>
+                <option value="18-25">18-25</option>
+                <option value="26-35">26-35</option>
+                <option value="36-45">36-45</option>
+                <option value="46-60">46-60</option>
+                <option value="60+">60+</option>
             </select><br><br>
 
+            <!-- Género -->
             <label for="genero">Género</label><br>
             <select name="genero" id="genero">
-                <option value="">Selecciona una opción</option>
+                <option value="">Selecciona</option>
                 <option value="todos">Todos</option>
                 <option value="hombres">Hombres</option>
                 <option value="mujeres">Mujeres</option>
-                <option value="otro">Otro / Prefiero no decirlo</option>
-            </select><br><br>
-
-            <label for="intereses">Intereses principales</label><br>
-            <select name="intereses" id="intereses">
-                <option value="">Selecciona una opción</option>
-                <option value="tecnologia">Tecnología</option>
-                <option value="moda">Moda</option>
-                <option value="deportes">Deportes</option>
-                <option value="educacion">Educación</option>
-                <option value="ocio">Ocio / Entretenimiento</option>
-                <option value="salud">Salud y bienestar</option>
                 <option value="otro">Otro</option>
             </select><br><br>
 
-            <label for="idiomas">Idioma(s) de la web</label><br>
+            <!-- Idiomas -->
+            <label for="idiomas">Idiomas</label><br>
             <input type="text" name="idiomas" id="idiomas"><br><br>
 
-            <label>¿Web multidioma?</label><br>
-            <input type="radio" name="multidioma" id="multidioma_si" value="si">
-            <label for="multidioma_si">Sí</label>
-
-            <input type="radio" name="multidioma" id="multidioma_no" value="no">
-            <label for="multidioma_no">No</label>
+            <!-- Multidioma -->
+            <label>¿Multidioma?</label><br>
+            <input type="radio" name="multidioma" value="si"> Sí
+            <input type="radio" name="multidioma" value="no"> No
         </fieldset>
-
 
         <br>
 
-        <!-- FUNCIONALIDADES -->
+        <!-- Funcionalidades -->
         <fieldset>
-            <legend>Qué funciones te gustaría tener</legend>
+            <legend>Funcionalidades</legend>
 
-            <input type="checkbox" name="funcionalidades[]" id="func_formulario" value="formulario">
-            <label for="func_formulario">Formulario de contacto</label><br>
+            <input type="checkbox" name="funcionalidades[]" value="formulario"> Formulario<br>
+            <input type="checkbox" name="funcionalidades[]" value="login"> Login<br>
+            <input type="checkbox" name="funcionalidades[]" value="tienda"> Tienda online<br>
+            <input type="checkbox" name="funcionalidades[]" value="pagos"> Pagos<br>
+            <input type="checkbox" name="funcionalidades[]" value="blog"> Blog<br>
+            <input type="checkbox" name="funcionalidades[]" value="seo"> SEO<br><br>
 
-            <input type="checkbox" name="funcionalidades[]" id="func_login" value="login">
-            <label for="func_login">Área privada / Login</label><br>
-
-            <input type="checkbox" name="funcionalidades[]" id="func_tienda" value="tienda">
-            <label for="func_tienda">Tienda online</label><br>
-
-            <input type="checkbox" name="funcionalidades[]" id="func_pagos" value="pagos">
-            <label for="func_pagos">Pasarela de pago</label><br>
-
-            <input type="checkbox" name="funcionalidades[]" id="func_blog" value="blog">
-            <label for="func_blog">Blog</label><br>
-
-            <input type="checkbox" name="funcionalidades[]" id="func_seo" value="seo">
-            <label for="func_seo">SEO básico</label><br>
-
-            <input type="checkbox" name="funcionalidades[]" id="func_analitica" value="analitica">
-            <label for="func_analitica">Analítica web</label><br><br>
-
-            <label for="otras_funcionalidades">Otras funcionalidades que quieras añadir</label><br>
-            <textarea name="otras_funcionalidades" id="otras_funcionalidades" rows="3" cols="40"></textarea>
+            <!-- Extras -->
+            <label for="otras_funcionalidades">Otras</label><br>
+            <textarea name="otras_funcionalidades" id="otras_funcionalidades" rows="3"></textarea>
         </fieldset>
 
         <br>
 
-        <!-- DISEÑO -->
-        <fieldset>
-            <legend>Diseño y estilo</legend>
+        <!-- Diseño -->
+         <fieldset> <legend>Diseño y estilo</legend> 
+            <label>¿Tienes identidad visual?</label><br> 
+            <input type="checkbox" name="branding" id="branding_logo" value="logo"> 
+            <label for="branding_logo">Logo</label> <br> 
+            <input type="checkbox" name="branding" id="branding_tipografia" value="tipografia"> 
+            <label for="branding_tipografia">Tipografía</label><br><br> 
+            <label>¡Señala tus colores corporativos!</label><br><br> 
+            <input type="color" name="branding" id="branding_colores" value="colores"> 
+            <label for="branding_colores"></label> <br> <br> 
+            <label for="referencias">Webs que te inspiran</label><br> 
+            <textarea name="referencias" id="referencias" rows="3" cols="40">
 
-
-            <label>¿Tienes identidad visual?</label><br>
-
-            <input type="checkbox" name="branding" id="branding_logo" value="logo">
-            <label for="branding_logo">Logo</label>
-            <br>
-            <input type="checkbox" name="branding" id="branding_tipografia" value="tipografia">
-            <label for="branding_tipografia">Tipografía</label><br><br>
-
-            <label>¡Señala tus colores corporativos!</label><br><br>
-            <input type="color" name="branding" id="branding_colores" value="colores">
-            <label for="branding_colores">Colores corporativos</label>
-            <br>
-            <br>
-            <label for="referencias">Webs que te inspiran</label><br>
-            <textarea name="referencias" id="referencias" rows="3" cols="40"></textarea><br><br>
-
-            <label for="tipo_diseno">Tipo de diseño que prefieres</label><br>
-            <select name="tipo_diseno" id="tipo_diseno">
-                <option value="plantilla">Plantilla</option>
-                <option value="personalizado">Diseño personalizado</option>
-            </select>
-        </fieldset>
-
+            </textarea><br><br> 
+            <label for="tipo_diseno">Tipo de diseño que prefieres</label><br> 
+            <select name="tipo_diseno" id="tipo_diseno"> 
+                <option value="plantilla">Plantilla</option> 
+                <option value="personalizado">Diseño personalizado</option> 
+            </select> 
+        </fieldset> 
+  
         <br>
 
-        <!-- HOSTING Y DOMINIO -->
+        <!-- Hosting y dominio -->
         <fieldset>
             <legend>Hosting y dominio</legend>
 
-            <label for="hosting">¿Ya tienes hosting?</label><br>
+            <label for="hosting">¿Hosting?</label><br>
             <select name="hosting" id="hosting">
                 <option value="si">Sí</option>
                 <option value="no">No</option>
-                <option value="no_lo_se">No estoy seguro/a</option>
+                <option value="ns">No lo sé</option>
             </select><br><br>
 
-            <label for="proveedor_hosting">Proveedor de hosting (si tienes)</label><br>
-            <input type="text" name="proveedor_hosting" id="proveedor_hosting"><br><br>
-
-            <label>¿Ya tienes un dominio?</label><br>
-            <input type="radio" name="dominio" id="dominio_si" value="si">
-            <label for="dominio_si">Sí</label>
-
-            <input type="radio" name="dominio" id="dominio_no" value="no">
-            <label for="dominio_no">No</label><br><br>
-
-            <label for="nombre_dominio">Nombre del dominio</label><br>
+            <label for="nombre_dominio">Dominio</label><br>
             <input type="text" name="nombre_dominio" id="nombre_dominio">
         </fieldset>
 
         <br>
 
-        <!-- PLAZOS Y PRESUPUESTO -->
+        <!-- Presupuesto -->
         <fieldset>
-            <legend>Plazos y presupuesto</legend>
+    <legend>Plazos y presupuesto</legend>
 
-            <label for="fecha">¿Para cuándo te gustaría tenerlo listo?</label><br>
-            <input type="date" name="fecha" id="fecha"><br><br>
+    <label for="fecha">Fecha</label><br>
+    <input type="date" name="fecha" id="fecha"><br><br>
 
-            <label for="presupuesto">Presupuesto aproximado</label><br>
-            <select name="presupuesto" id="presupuesto">
-                <option value="bajo">Menos de 1.000 €</option>
-                <option value="medio">Entre 1.000 € y 3.000 €</option>
-                <option value="alto">Más de 3.000 €</option>
-                <option value="definir">A definir</option>
-            </select>
+    <label for="presupuesto">Presupuesto aproximado</label><br>
+    <select name="presupuesto" id="presupuesto">
+        <option value="bajo">Menos de 1000€</option>
+        <option value="medio">1000€ - 3000€</option>
+        <option value="alto">Más de 3000€</option>
+    </select>
+</fieldset>
+
+        <br>
+
+        <!-- Comentarios finales -->
+        <fieldset>
+            <legend>Notas</legend>
+
+            <textarea name="comentarios" rows="5"></textarea>
         </fieldset>
 
         <br>
 
-        <!-- INFORMACIÓN ADICIONAL -->
-        <fieldset>
-            <legend>Notas finales</legend>
-
-            <label for="comentarios">¿Algo más que quieras contarme?</label><br>
-            <textarea name="comentarios" id="comentarios" rows="5" cols="50"></textarea>
-        </fieldset>
-
-        <br>
-
-        <!-- LEGAL -->
-        <input type="checkbox" name="privacidad" required>
-        Sí, acepto la política de privacidad *
+        <!-- Política -->
+        <input type="checkbox" required> Acepto la política de privacidad *
 
         <br><br>
 
-        <input type="submit" value="¡Enviar mi solicitud!">
+        <!-- Enviar -->
+        <input type="submit" value="Enviar">
 
     </form>
 
-
 </body>
-
 </html>
